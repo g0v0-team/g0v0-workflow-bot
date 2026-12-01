@@ -1,61 +1,50 @@
 # g0v0-workflow-bot
 
-## GitHub Project assignment
+`g0v0-team` 内部使用的工作流机器人，基于 [NoneBot2](https://nonebot.dev/)、OneBot V11、Discord 与 GitHub 适配器构建，整合跨平台消息桥接与 GitHub 研发协作自动化能力。
 
-Project assignment is enabled by default for `g0v0-team` Project 6. The GitHub App must be installed on the organization repositories with **Organization permissions → Projects → Read and write** and repository **Issues** and **Pull requests** read access. Subscribe to **Issues**, **Pull request**, and **Pull request review** webhook events.
+## 核心功能
 
-- Issues created by a listed developer or assigned to one start in **To Do**. When a developer opens a PR that GitHub links to an issue, the issue moves to **In Progress**.
-- A developer's PR starts in **In Progress**. An outstanding review request for a listed developer moves it to **Pending Review** for the author and assignees and **Pending Your Review** for the requested reviewer. Completing or removing the request clears that reviewer's pending status.
-- Closing a tracked issue or closing or merging a tracked PR moves it to **Done** on the corresponding boards.
+### 消息桥接
 
-Use `project_assignment_enabled=false` to disable this integration. The project and roster can be configured with `project_assignment_owner`, `project_assignment_number`, and `project_assignment_developers`. The per-developer single-select fields in the project must have the same names as the configured GitHub logins.
+- **Discord ↔ QQ 双向互通**：支持多路由消息转发、头像卡片与 Components V2 渲染、双向账号绑定与原生 `@` 提及、跨平台回复引用追踪，以及维护频道转交。
+- **Support 类别转发与通知**：支持按 Discord 分类自动转发频道/Forum/线程消息并回传回复，以及 Forum 新帖摘要与新工单提醒。
 
-## GitHub account binding
+### GitHub 协作自动化
 
-Register a dedicated GitHub OAuth App with `<github_oauth_base_url>/gh-oauth` as its authorization callback URL. The default callback is `https://example.com/gh-oauth`. Set these values in the deployed bot's environment.
+- **AI PR 代码审查**：基于 `pydantic-ai` 与隔离 Docker 沙箱容器，支持 PR 自动审查、`/review` 按需审查、多轮上下文迭代、错峰调度与自定义模型网关。
+- **GitHub Project 看板同步**：自动跟踪组织内的 Issue 与 PR，实时维护总体 `Status` 及每位开发者的个人看板状态字段。
+- **账号绑定与审查通知提醒**：支持通过 `/ghbind` 完成 GitHub OAuth 绑定，自动推送分配/审查 QQ 私信通知、定时催审、24 小时超时评论与符合策略时的超时自动批准。
 
-```dotenv
-github_oauth_client_id=your_oauth_app_client_id
-github_oauth_client_secret=your_oauth_app_client_secret
-github_oauth_base_url=https://example.com
+## 快速开始
+
+确保已安装 Python `>= 3.12` 与 [uv](https://docs.astral.sh/uv/)，完成基础环境与所需功能的 `.env` 配置后执行：
+
+```bash
+uv sync
+LOG_LEVEL=INFO uv run nb orm upgrade
+uv run nb run
 ```
 
-Run `LOG_LEVEL=INFO nb orm upgrade` before restarting the bot, and route `GET /gh-oauth` through the HTTPS reverse proxy to the bot. Set the deployment log level to `INFO` and omit callback query parameters from access logs.
+Linux 环境可使用 `./install-service.sh` 安装并启动用户级 `systemd` 服务。基础部署与反向代理配置请参阅 [部署与基础配置](docs/deployment.md)，各功能所需的第三方平台应用创建与权限清单见下方对应文档。
 
-Send `/ghbind` to the bot in a OneBot private chat. The link expires after 10 minutes and can be used once. The OAuth App requests an empty scope and reads the authenticated user's GitHub ID and login. The database stores these values with the initiating QQ ID. A successful authorization can update that QQ user's binding, and each GitHub ID can belong to only one QQ account.
+## 文档目录
 
-## GitHub notifications and review timeouts
+### 部署与运维
 
-The bot sends OneBot private messages for issue and PR assignments, and for individual PR review requests. Recipients must have a GitHub account linked with `/ghbind`. If more than one OneBot account is connected, set `github_notification_onebot_id` to the account that should send these messages.
+| 文档 | 说明 |
+| --- | --- |
+| [部署与基础配置](docs/deployment.md) | 环境要求、基础 `.env` 配置、反向代理路径与安全建议、数据库迁移与 `systemd` 部署 |
 
-- Pending reviewers get reminders at 12:00 and 19:00 UTC+8 during the first 24 hours of each request. A review response or withdrawal of the request stops that reviewer's reminders.
-- After 24 hours without a response, the bot comments on the PR and suggests another reviewer. Each new review request starts its own 24-hour reminder period.
-- A PR becomes eligible for automatic approval after individual review requests have been sent to at least two distinct developers in `project_assignment_developers` in the current round. The latest request to a configured developer starts a 24-hour countdown. A later request restarts the countdown. Before approving, the bot checks that the latest request is still pending and that the PR is open and out of draft.
-- A requested reviewer or a configured developer who intervenes cancels automatic approval. If a configured developer who was never requested intervenes through a public PR comment or review, the original reviewers keep their reminders and the timeout comment omits the suggestion to find someone else.
-- After a requested reviewer or a configured developer submits a review, the next individual review request starts a new round. Earlier requests stop generating reminders and their reviewers no longer count toward the two-developer threshold. The bot writes timeout comments and automatic approval messages on GitHub in English.
+### 消息桥接
 
-GitHub only exposes public review activity to the bot. A private draft review becomes visible after it is submitted. Apply the ORM migration before enabling these jobs.
+| 文档 | 说明 |
+| --- | --- |
+| [Discord ↔ QQ 桥接](docs/discord-qq-bridge.md) | Discord Bot 与 OneBot V11 创建及权限、双向路由配置、消息渲染与提及/回复规则、`/dc` / `/to_maintainer` / `/bridge` 指令、Support 类别转发与通知 |
 
-## Review provider configuration
+### GitHub 工作流
 
-- `review_enabled` defaults to `true`. Set `review_enabled=false` and restart the bot to disable automatic AI reviews, the `/review` command, and processing of queued AI reviews. Pending jobs can resume when the feature is enabled again. GitHub notifications and review reminders are controlled separately.
-- `provider: str | None = "deepseek"` selects a built-in Pydantic AI provider and its model implementation.
-- `review_base_url: str | None = None` overrides `provider` when supplied, using an OpenAI-compatible endpoint.
-- `review_api_key` is passed to the selected provider. When omitted for a built-in provider, its normal environment-based authentication is used.
-- When AI review is enabled, startup requires either `provider` or `review_base_url`.
-- `review_request_limit` defaults to 1000 requests per iteration. The cumulative request limit is `review_request_limit × review_iteration` (1000 for iteration 1, 2000 for iteration 2, etc.), and historical request usage counts toward that cumulative limit. A positive integer changes the per-iteration allowance; `None` disables the limit.
-
-For the built-in DeepSeek provider, leave `review_base_url` unset:
-
-```dotenv
-provider=deepseek
-review_model=deepseek-flash
-```
-
-To use a custom gateway, set `review_base_url`; it takes priority over `provider`:
-
-```dotenv
-review_base_url=https://gateway.example.com/v1
-review_api_key=your_api_key_here
-review_model=your_model_here
-```
+| 文档 | 说明 |
+| --- | --- |
+| [GitHub AI PR 审查](docs/github-ai-review.md) | GitHub App / Webhook 创建及权限、自动与 `/review` 手动审查、Docker 沙箱队列、错峰调度、内置 Provider 与自定义网关配置 |
+| [GitHub Project 看板同步](docs/github-project.md) | GitHub App / Webhook 创建及权限、Project V2 字段准备、Issue 与 PR 状态自动流转规则及配置 |
+| [GitHub 账号绑定与通知提醒](docs/github-notifications.md) | GitHub OAuth App / GitHub App / OneBot 创建及权限、`/ghbind` 绑定、分配与审查私信通知、定时催审、24 小时超时评论与自动批准策略 |
