@@ -1,0 +1,2154 @@
+{
+  "source": "https://koishi.js.org/QFace/assets/qq_emoji/_index.v2.json",
+  "synced_at": "2026-09-28T03:43:28.805Z",
+  "faces": {
+    "0": {
+      "name": "/惊讶",
+      "path": "assets/qq_emoji/0/apng/0.png"
+    },
+    "1": {
+      "name": "/撇嘴",
+      "path": "assets/qq_emoji/1/apng/1.png"
+    },
+    "2": {
+      "name": "/色",
+      "path": "assets/qq_emoji/2/apng/2.png"
+    },
+    "3": {
+      "name": "/发呆",
+      "path": "assets/qq_emoji/3/apng/3.png"
+    },
+    "4": {
+      "name": "/得意",
+      "path": "assets/qq_emoji/4/apng/4.png"
+    },
+    "5": {
+      "name": "/流泪",
+      "path": "assets/qq_emoji/5/apng/5.png"
+    },
+    "6": {
+      "name": "/害羞",
+      "path": "assets/qq_emoji/6/apng/6.png"
+    },
+    "7": {
+      "name": "/闭嘴",
+      "path": "assets/qq_emoji/7/apng/7.png"
+    },
+    "8": {
+      "name": "/睡",
+      "path": "assets/qq_emoji/8/apng/8.png"
+    },
+    "9": {
+      "name": "/大哭",
+      "path": "assets/qq_emoji/9/apng/9.png"
+    },
+    "10": {
+      "name": "/尴尬",
+      "path": "assets/qq_emoji/10/apng/10.png"
+    },
+    "11": {
+      "name": "/发怒",
+      "path": "assets/qq_emoji/11/apng/11.png"
+    },
+    "12": {
+      "name": "/调皮",
+      "path": "assets/qq_emoji/12/apng/12.png"
+    },
+    "13": {
+      "name": "/呲牙",
+      "path": "assets/qq_emoji/13/apng/13.png"
+    },
+    "14": {
+      "name": "/微笑",
+      "path": "assets/qq_emoji/14/apng/14.png"
+    },
+    "15": {
+      "name": "/难过",
+      "path": "assets/qq_emoji/15/apng/15.png"
+    },
+    "16": {
+      "name": "/酷",
+      "path": "assets/qq_emoji/16/apng/16.png"
+    },
+    "18": {
+      "name": "/抓狂",
+      "path": "assets/qq_emoji/18/apng/18.png"
+    },
+    "19": {
+      "name": "/吐",
+      "path": "assets/qq_emoji/19/apng/19.png"
+    },
+    "20": {
+      "name": "/偷笑",
+      "path": "assets/qq_emoji/20/apng/20.png"
+    },
+    "21": {
+      "name": "/可爱",
+      "path": "assets/qq_emoji/21/apng/21.png"
+    },
+    "22": {
+      "name": "/白眼",
+      "path": "assets/qq_emoji/22/apng/22.png"
+    },
+    "23": {
+      "name": "/傲慢",
+      "path": "assets/qq_emoji/23/apng/23.png"
+    },
+    "24": {
+      "name": "/饥饿",
+      "path": "assets/qq_emoji/24/apng/24.png"
+    },
+    "25": {
+      "name": "/困",
+      "path": "assets/qq_emoji/25/apng/25.png"
+    },
+    "26": {
+      "name": "/惊恐",
+      "path": "assets/qq_emoji/26/apng/26.png"
+    },
+    "27": {
+      "name": "/流汗",
+      "path": "assets/qq_emoji/27/apng/27.png"
+    },
+    "28": {
+      "name": "/憨笑",
+      "path": "assets/qq_emoji/28/apng/28.png"
+    },
+    "29": {
+      "name": "/悠闲",
+      "path": "assets/qq_emoji/29/apng/29.png"
+    },
+    "30": {
+      "name": "/奋斗",
+      "path": "assets/qq_emoji/30/apng/30.png"
+    },
+    "31": {
+      "name": "/咒骂",
+      "path": "assets/qq_emoji/31/apng/31.png"
+    },
+    "32": {
+      "name": "/疑问",
+      "path": "assets/qq_emoji/32/apng/32.png"
+    },
+    "33": {
+      "name": "/嘘",
+      "path": "assets/qq_emoji/33/apng/33.png"
+    },
+    "34": {
+      "name": "/晕",
+      "path": "assets/qq_emoji/34/apng/34.png"
+    },
+    "35": {
+      "name": "/折磨",
+      "path": "assets/qq_emoji/35/apng/35.png"
+    },
+    "36": {
+      "name": "/衰",
+      "path": "assets/qq_emoji/36/apng/36.png"
+    },
+    "37": {
+      "name": "/骷髅",
+      "path": "assets/qq_emoji/37/apng/37.png"
+    },
+    "38": {
+      "name": "/敲打",
+      "path": "assets/qq_emoji/38/apng/38.png"
+    },
+    "39": {
+      "name": "/再见",
+      "path": "assets/qq_emoji/39/apng/39.png"
+    },
+    "41": {
+      "name": "/发抖",
+      "path": "assets/qq_emoji/41/apng/41.png"
+    },
+    "42": {
+      "name": "/爱情",
+      "path": "assets/qq_emoji/42/apng/42.png"
+    },
+    "43": {
+      "name": "/跳跳",
+      "path": "assets/qq_emoji/43/apng/43.png"
+    },
+    "46": {
+      "name": "/猪头",
+      "path": "assets/qq_emoji/46/apng/46.png"
+    },
+    "49": {
+      "name": "/拥抱",
+      "path": "assets/qq_emoji/49/apng/49.png"
+    },
+    "53": {
+      "name": "/蛋糕",
+      "path": "assets/qq_emoji/53/apng/53.png"
+    },
+    "55": {
+      "name": "/炸弹",
+      "path": "assets/qq_emoji/55/apng/55.png"
+    },
+    "56": {
+      "name": "/刀",
+      "path": "assets/qq_emoji/56/apng/56.png"
+    },
+    "59": {
+      "name": "/便便",
+      "path": "assets/qq_emoji/59/apng/59.png"
+    },
+    "60": {
+      "name": "/咖啡",
+      "path": "assets/qq_emoji/60/apng/60.png"
+    },
+    "63": {
+      "name": "/玫瑰",
+      "path": "assets/qq_emoji/63/apng/63.png"
+    },
+    "64": {
+      "name": "/凋谢",
+      "path": "assets/qq_emoji/64/apng/64.png"
+    },
+    "66": {
+      "name": "/爱心",
+      "path": "assets/qq_emoji/66/apng/66.png"
+    },
+    "67": {
+      "name": "/心碎",
+      "path": "assets/qq_emoji/67/apng/67.png"
+    },
+    "74": {
+      "name": "/太阳",
+      "path": "assets/qq_emoji/74/apng/74.png"
+    },
+    "75": {
+      "name": "/月亮",
+      "path": "assets/qq_emoji/75/apng/75.png"
+    },
+    "76": {
+      "name": "/赞",
+      "path": "assets/qq_emoji/76/apng/76.png"
+    },
+    "77": {
+      "name": "/踩",
+      "path": "assets/qq_emoji/77/apng/77.png"
+    },
+    "78": {
+      "name": "/握手",
+      "path": "assets/qq_emoji/78/apng/78.png"
+    },
+    "79": {
+      "name": "/胜利",
+      "path": "assets/qq_emoji/79/apng/79.png"
+    },
+    "85": {
+      "name": "/飞吻",
+      "path": "assets/qq_emoji/85/apng/85.png"
+    },
+    "86": {
+      "name": "/怄火",
+      "path": "assets/qq_emoji/86/apng/86.png"
+    },
+    "89": {
+      "name": "/西瓜",
+      "path": "assets/qq_emoji/89/apng/89.png"
+    },
+    "96": {
+      "name": "/冷汗",
+      "path": "assets/qq_emoji/96/apng/96.png"
+    },
+    "97": {
+      "name": "/擦汗",
+      "path": "assets/qq_emoji/97/apng/97.png"
+    },
+    "98": {
+      "name": "/抠鼻",
+      "path": "assets/qq_emoji/98/apng/98.png"
+    },
+    "99": {
+      "name": "/鼓掌",
+      "path": "assets/qq_emoji/99/apng/99.png"
+    },
+    "100": {
+      "name": "/糗大了",
+      "path": "assets/qq_emoji/100/apng/100.png"
+    },
+    "101": {
+      "name": "/坏笑",
+      "path": "assets/qq_emoji/101/apng/101.png"
+    },
+    "102": {
+      "name": "/左哼哼",
+      "path": "assets/qq_emoji/102/apng/102.png"
+    },
+    "103": {
+      "name": "/右哼哼",
+      "path": "assets/qq_emoji/103/apng/103.png"
+    },
+    "104": {
+      "name": "/哈欠",
+      "path": "assets/qq_emoji/104/apng/104.png"
+    },
+    "105": {
+      "name": "/鄙视",
+      "path": "assets/qq_emoji/105/apng/105.png"
+    },
+    "106": {
+      "name": "/委屈",
+      "path": "assets/qq_emoji/106/apng/106.png"
+    },
+    "107": {
+      "name": "/快哭了",
+      "path": "assets/qq_emoji/107/apng/107.png"
+    },
+    "108": {
+      "name": "/阴险",
+      "path": "assets/qq_emoji/108/apng/108.png"
+    },
+    "109": {
+      "name": "/左亲亲",
+      "path": "assets/qq_emoji/109/apng/109.png"
+    },
+    "110": {
+      "name": "/吓",
+      "path": "assets/qq_emoji/110/apng/110.png"
+    },
+    "111": {
+      "name": "/可怜",
+      "path": "assets/qq_emoji/111/apng/111.png"
+    },
+    "112": {
+      "name": "/菜刀",
+      "path": "assets/qq_emoji/112/apng/112.png"
+    },
+    "114": {
+      "name": "/篮球",
+      "path": "assets/qq_emoji/114/apng/114.png"
+    },
+    "116": {
+      "name": "/示爱",
+      "path": "assets/qq_emoji/116/apng/116.png"
+    },
+    "118": {
+      "name": "/抱拳",
+      "path": "assets/qq_emoji/118/apng/118.png"
+    },
+    "119": {
+      "name": "/勾引",
+      "path": "assets/qq_emoji/119/apng/119.png"
+    },
+    "120": {
+      "name": "/拳头",
+      "path": "assets/qq_emoji/120/apng/120.png"
+    },
+    "121": {
+      "name": "/差劲",
+      "path": "assets/qq_emoji/121/apng/121.png"
+    },
+    "122": {
+      "name": "/爱你",
+      "path": null
+    },
+    "123": {
+      "name": "/NO",
+      "path": "assets/qq_emoji/123/apng/123.png"
+    },
+    "124": {
+      "name": "/OK",
+      "path": "assets/qq_emoji/124/apng/124.png"
+    },
+    "125": {
+      "name": "/转圈",
+      "path": "assets/qq_emoji/125/apng/125.png"
+    },
+    "129": {
+      "name": "/挥手",
+      "path": "assets/qq_emoji/129/apng/129.png"
+    },
+    "137": {
+      "name": "/鞭炮",
+      "path": "assets/qq_emoji/137/apng/137.png"
+    },
+    "144": {
+      "name": "/喝彩",
+      "path": "assets/qq_emoji/144/apng/144.png"
+    },
+    "146": {
+      "name": "/爆筋",
+      "path": "assets/qq_emoji/146/apng/146.png"
+    },
+    "147": {
+      "name": "/棒棒糖",
+      "path": "assets/qq_emoji/147/apng/147.png"
+    },
+    "148": {
+      "name": "/喝奶",
+      "path": "assets/qq_emoji/148/apng/148.png"
+    },
+    "169": {
+      "name": "/手枪",
+      "path": "assets/qq_emoji/169/apng/169.png"
+    },
+    "171": {
+      "name": "/茶",
+      "path": "assets/qq_emoji/171/apng/171.png"
+    },
+    "172": {
+      "name": "/眨眼睛",
+      "path": "assets/qq_emoji/172/apng/172.png"
+    },
+    "173": {
+      "name": "/泪奔",
+      "path": "assets/qq_emoji/173/apng/173.png"
+    },
+    "174": {
+      "name": "/无奈",
+      "path": "assets/qq_emoji/174/apng/174.png"
+    },
+    "175": {
+      "name": "/卖萌",
+      "path": "assets/qq_emoji/175/apng/175.png"
+    },
+    "176": {
+      "name": "/小纠结",
+      "path": "assets/qq_emoji/176/apng/176.png"
+    },
+    "177": {
+      "name": "/喷血",
+      "path": "assets/qq_emoji/177/apng/177.png"
+    },
+    "178": {
+      "name": "/斜眼笑",
+      "path": "assets/qq_emoji/178/apng/178.png"
+    },
+    "179": {
+      "name": "/doge",
+      "path": "assets/qq_emoji/179/apng/179.png"
+    },
+    "180": {
+      "name": "/惊喜",
+      "path": null
+    },
+    "181": {
+      "name": "/戳一戳",
+      "path": "assets/qq_emoji/181/apng/181.png"
+    },
+    "182": {
+      "name": "/笑哭",
+      "path": "assets/qq_emoji/182/apng/182.png"
+    },
+    "183": {
+      "name": "/我最美",
+      "path": "assets/qq_emoji/183/apng/183.png"
+    },
+    "185": {
+      "name": "/羊驼",
+      "path": "assets/qq_emoji/185/apng/185.png"
+    },
+    "187": {
+      "name": "/幽灵",
+      "path": "assets/qq_emoji/187/apng/187.png"
+    },
+    "193": {
+      "name": "/大笑",
+      "path": null
+    },
+    "194": {
+      "name": "/不开心",
+      "path": null
+    },
+    "198": {
+      "name": "/呃",
+      "path": null
+    },
+    "200": {
+      "name": "/求求",
+      "path": null
+    },
+    "201": {
+      "name": "/点赞",
+      "path": "assets/qq_emoji/201/apng/201.png"
+    },
+    "202": {
+      "name": "/无聊",
+      "path": null
+    },
+    "203": {
+      "name": "/托脸",
+      "path": null
+    },
+    "204": {
+      "name": "/吃",
+      "path": null
+    },
+    "206": {
+      "name": "/害怕",
+      "path": null
+    },
+    "210": {
+      "name": "/飙泪",
+      "path": null
+    },
+    "211": {
+      "name": "/我不看",
+      "path": null
+    },
+    "212": {
+      "name": "/托腮",
+      "path": "assets/qq_emoji/212/apng/212.png"
+    },
+    "214": {
+      "name": "/啵啵",
+      "path": null
+    },
+    "215": {
+      "name": "/糊脸",
+      "path": null
+    },
+    "216": {
+      "name": "/拍头",
+      "path": null
+    },
+    "217": {
+      "name": "/扯一扯",
+      "path": null
+    },
+    "218": {
+      "name": "/舔一舔",
+      "path": null
+    },
+    "219": {
+      "name": "/蹭一蹭",
+      "path": null
+    },
+    "221": {
+      "name": "/顶呱呱",
+      "path": null
+    },
+    "222": {
+      "name": "/抱抱",
+      "path": null
+    },
+    "223": {
+      "name": "/暴击",
+      "path": null
+    },
+    "224": {
+      "name": "/开枪",
+      "path": null
+    },
+    "225": {
+      "name": "/撩一撩",
+      "path": null
+    },
+    "226": {
+      "name": "/拍桌",
+      "path": null
+    },
+    "227": {
+      "name": "/拍手",
+      "path": null
+    },
+    "229": {
+      "name": "/干杯",
+      "path": null
+    },
+    "230": {
+      "name": "/嘲讽",
+      "path": null
+    },
+    "231": {
+      "name": "/哼",
+      "path": null
+    },
+    "232": {
+      "name": "/佛系",
+      "path": null
+    },
+    "233": {
+      "name": "/掐一掐",
+      "path": null
+    },
+    "235": {
+      "name": "/颤抖",
+      "path": null
+    },
+    "237": {
+      "name": "/偷看",
+      "path": null
+    },
+    "238": {
+      "name": "/扇脸",
+      "path": null
+    },
+    "239": {
+      "name": "/原谅",
+      "path": null
+    },
+    "240": {
+      "name": "/喷脸",
+      "path": null
+    },
+    "241": {
+      "name": "/生日快乐",
+      "path": null
+    },
+    "243": {
+      "name": "/甩头",
+      "path": null
+    },
+    "244": {
+      "name": "/扔狗",
+      "path": null
+    },
+    "262": {
+      "name": "/脑阔疼",
+      "path": "assets/qq_emoji/262/apng/262.png"
+    },
+    "263": {
+      "name": "/沧桑",
+      "path": "assets/qq_emoji/263/apng/263.png"
+    },
+    "264": {
+      "name": "/捂脸",
+      "path": "assets/qq_emoji/264/apng/264.png"
+    },
+    "265": {
+      "name": "/辣眼睛",
+      "path": "assets/qq_emoji/265/apng/265.png"
+    },
+    "266": {
+      "name": "/哦哟",
+      "path": "assets/qq_emoji/266/apng/266.png"
+    },
+    "267": {
+      "name": "/头秃",
+      "path": "assets/qq_emoji/267/apng/267.png"
+    },
+    "268": {
+      "name": "/问号脸",
+      "path": "assets/qq_emoji/268/apng/268.png"
+    },
+    "269": {
+      "name": "/暗中观察",
+      "path": "assets/qq_emoji/269/apng/269.png"
+    },
+    "270": {
+      "name": "/emm",
+      "path": "assets/qq_emoji/270/apng/270.png"
+    },
+    "271": {
+      "name": "/吃瓜",
+      "path": "assets/qq_emoji/271/apng/270.png"
+    },
+    "272": {
+      "name": "/呵呵哒",
+      "path": "assets/qq_emoji/272/apng/272.png"
+    },
+    "273": {
+      "name": "/我酸了",
+      "path": "assets/qq_emoji/273/apng/273.png"
+    },
+    "277": {
+      "name": "/汪汪",
+      "path": "assets/qq_emoji/277/apng/277.png"
+    },
+    "278": {
+      "name": "/汗",
+      "path": null
+    },
+    "281": {
+      "name": "/无眼笑",
+      "path": "assets/qq_emoji/281/apng/281.png"
+    },
+    "282": {
+      "name": "/敬礼",
+      "path": "assets/qq_emoji/282/apng/282.png"
+    },
+    "283": {
+      "name": "/狂笑",
+      "path": "assets/qq_emoji/283/apng/283.png"
+    },
+    "284": {
+      "name": "/面无表情",
+      "path": "assets/qq_emoji/284/apng/284.png"
+    },
+    "285": {
+      "name": "/摸鱼",
+      "path": "assets/qq_emoji/285/apng/285.png"
+    },
+    "286": {
+      "name": "/魔鬼笑",
+      "path": "assets/qq_emoji/286/apng/286.png"
+    },
+    "287": {
+      "name": "/哦",
+      "path": "assets/qq_emoji/287/apng/287.png"
+    },
+    "288": {
+      "name": "/请",
+      "path": null
+    },
+    "289": {
+      "name": "/睁眼",
+      "path": "assets/qq_emoji/289/apng/289.png"
+    },
+    "290": {
+      "name": "/敲开心",
+      "path": null
+    },
+    "292": {
+      "name": "/让我康康",
+      "path": null
+    },
+    "293": {
+      "name": "/摸锦鲤",
+      "path": "assets/qq_emoji/293/apng/293.png"
+    },
+    "294": {
+      "name": "/期待",
+      "path": "assets/qq_emoji/294/apng/294.png"
+    },
+    "295": {
+      "name": "/拿到红包",
+      "path": "assets/qq_emoji/295/apng/295.png"
+    },
+    "297": {
+      "name": "/拜谢",
+      "path": "assets/qq_emoji/297/apng/297.png"
+    },
+    "298": {
+      "name": "/元宝",
+      "path": "assets/qq_emoji/298/apng/298.png"
+    },
+    "299": {
+      "name": "/牛啊",
+      "path": "assets/qq_emoji/299/apng/299.png"
+    },
+    "300": {
+      "name": "/胖三斤",
+      "path": "assets/qq_emoji/300/apng/300.png"
+    },
+    "301": {
+      "name": "/好闪",
+      "path": null
+    },
+    "302": {
+      "name": "/左拜年",
+      "path": "assets/qq_emoji/302/apng/302.png"
+    },
+    "303": {
+      "name": "/右拜年",
+      "path": "assets/qq_emoji/303/apng/303.png"
+    },
+    "305": {
+      "name": "/右亲亲",
+      "path": "assets/qq_emoji/305/apng/305.png"
+    },
+    "306": {
+      "name": "/牛气冲天",
+      "path": "assets/qq_emoji/306/apng/306.png"
+    },
+    "307": {
+      "name": "/喵喵",
+      "path": "assets/qq_emoji/307/apng/307.png"
+    },
+    "311": {
+      "name": "/打call",
+      "path": "assets/qq_emoji/311/apng/311.png"
+    },
+    "312": {
+      "name": "/变形",
+      "path": "assets/qq_emoji/312/apng/312.png"
+    },
+    "314": {
+      "name": "/仔细分析",
+      "path": "assets/qq_emoji/314/apng/314.png"
+    },
+    "317": {
+      "name": "/菜汪",
+      "path": "assets/qq_emoji/317/apng/317.png"
+    },
+    "318": {
+      "name": "/崇拜",
+      "path": "assets/qq_emoji/318/apng/318.png"
+    },
+    "319": {
+      "name": "/比心",
+      "path": "assets/qq_emoji/319/apng/319.png"
+    },
+    "320": {
+      "name": "/庆祝",
+      "path": "assets/qq_emoji/320/apng/320.png"
+    },
+    "322": {
+      "name": "/拒绝",
+      "path": null
+    },
+    "323": {
+      "name": "/嫌弃",
+      "path": "assets/qq_emoji/323/apng/323.png"
+    },
+    "324": {
+      "name": "/吃糖",
+      "path": "assets/qq_emoji/324/apng/324.png"
+    },
+    "325": {
+      "name": "/惊吓",
+      "path": "assets/qq_emoji/325/apng/325.png"
+    },
+    "326": {
+      "name": "/生气",
+      "path": "assets/qq_emoji/326/apng/326.png"
+    },
+    "332": {
+      "name": "/举牌牌",
+      "path": "assets/qq_emoji/332/apng/332.png"
+    },
+    "333": {
+      "name": "/烟花",
+      "path": "assets/qq_emoji/333/apng/333.png"
+    },
+    "334": {
+      "name": "/虎虎生威",
+      "path": "assets/qq_emoji/334/apng/334.png"
+    },
+    "336": {
+      "name": "/豹富",
+      "path": "assets/qq_emoji/336/apng/336.png"
+    },
+    "337": {
+      "name": "/花朵脸",
+      "path": "assets/qq_emoji/337/apng/337.png"
+    },
+    "338": {
+      "name": "/我想开了",
+      "path": "assets/qq_emoji/338/apng/338.png"
+    },
+    "339": {
+      "name": "/舔屏",
+      "path": "assets/qq_emoji/339/apng/339.png"
+    },
+    "341": {
+      "name": "/打招呼",
+      "path": "assets/qq_emoji/341/apng/341.png"
+    },
+    "342": {
+      "name": "/酸Q",
+      "path": "assets/qq_emoji/342/apng/342.png"
+    },
+    "343": {
+      "name": "/我方了",
+      "path": "assets/qq_emoji/343/apng/343.png"
+    },
+    "344": {
+      "name": "/大怨种",
+      "path": "assets/qq_emoji/344/apng/344.png"
+    },
+    "345": {
+      "name": "/红包多多",
+      "path": "assets/qq_emoji/345/apng/345.png"
+    },
+    "346": {
+      "name": "/你真棒棒",
+      "path": "assets/qq_emoji/346/apng/346.png"
+    },
+    "347": {
+      "name": "/大展宏兔",
+      "path": "assets/qq_emoji/347/apng/347.png"
+    },
+    "348": {
+      "name": "/福萝卜",
+      "path": null
+    },
+    "349": {
+      "name": "/坚强",
+      "path": "assets/qq_emoji/349/apng/349.png"
+    },
+    "350": {
+      "name": "/贴贴",
+      "path": "assets/qq_emoji/350/apng/350.png"
+    },
+    "351": {
+      "name": "/敲敲",
+      "path": "assets/qq_emoji/351/apng/351.png"
+    },
+    "352": {
+      "name": "/咦",
+      "path": "assets/qq_emoji/352/apng/352.png"
+    },
+    "353": {
+      "name": "/拜托",
+      "path": "assets/qq_emoji/353/apng/353.png"
+    },
+    "354": {
+      "name": "/尊嘟假嘟",
+      "path": "assets/qq_emoji/354/apng/354.png"
+    },
+    "355": {
+      "name": "/耶",
+      "path": "assets/qq_emoji/355/apng/355.png"
+    },
+    "356": {
+      "name": "/666",
+      "path": "assets/qq_emoji/356/apng/356.png"
+    },
+    "357": {
+      "name": "/裂开",
+      "path": "assets/qq_emoji/357/apng/357.png"
+    },
+    "358": {
+      "name": "/骰子",
+      "path": "assets/qq_emoji/358/apng/358.png"
+    },
+    "359": {
+      "name": "/包剪锤",
+      "path": "assets/qq_emoji/359/apng/359.png"
+    },
+    "360": {
+      "name": "/亲亲",
+      "path": "assets/qq_emoji/360/apng/360.png"
+    },
+    "361": {
+      "name": "/狗狗笑哭",
+      "path": "assets/qq_emoji/361/apng/361.png"
+    },
+    "362": {
+      "name": "/好兄弟",
+      "path": "assets/qq_emoji/362/apng/362.png"
+    },
+    "363": {
+      "name": "/狗狗可怜",
+      "path": "assets/qq_emoji/363/apng/363.png"
+    },
+    "364": {
+      "name": "/超级赞",
+      "path": "assets/qq_emoji/364/apng/364.png"
+    },
+    "365": {
+      "name": "/狗狗生气",
+      "path": "assets/qq_emoji/365/apng/365.png"
+    },
+    "366": {
+      "name": "/芒狗",
+      "path": "assets/qq_emoji/366/apng/366.png"
+    },
+    "367": {
+      "name": "/狗狗疑问",
+      "path": "assets/qq_emoji/367/apng/367.png"
+    },
+    "368": {
+      "name": "/奥特笑哭",
+      "path": "assets/qq_emoji/368/apng/368.png"
+    },
+    "369": {
+      "name": "/彩虹",
+      "path": "assets/qq_emoji/369/apng/369.png"
+    },
+    "370": {
+      "name": "/祝贺",
+      "path": "assets/qq_emoji/370/apng/370.png"
+    },
+    "371": {
+      "name": "/冒泡",
+      "path": "assets/qq_emoji/371/apng/371.png"
+    },
+    "372": {
+      "name": "/气呼呼",
+      "path": "assets/qq_emoji/372/apng/372.png"
+    },
+    "373": {
+      "name": "/忙",
+      "path": "assets/qq_emoji/373/apng/373.png"
+    },
+    "374": {
+      "name": "/波波流泪",
+      "path": "assets/qq_emoji/374/apng/374.png"
+    },
+    "375": {
+      "name": "/超级鼓掌",
+      "path": "assets/qq_emoji/375/apng/375.png"
+    },
+    "376": {
+      "name": "/跺脚",
+      "path": "assets/qq_emoji/376/apng/376.png"
+    },
+    "377": {
+      "name": "/嗨",
+      "path": "assets/qq_emoji/377/apng/377.png"
+    },
+    "378": {
+      "name": "/企鹅笑哭",
+      "path": "assets/qq_emoji/378/apng/378.png"
+    },
+    "379": {
+      "name": "/企鹅流泪",
+      "path": "assets/qq_emoji/379/apng/379.png"
+    },
+    "380": {
+      "name": "/真棒",
+      "path": "assets/qq_emoji/380/apng/380.png"
+    },
+    "381": {
+      "name": "/路过",
+      "path": "assets/qq_emoji/381/apng/381.png"
+    },
+    "382": {
+      "name": "/emo",
+      "path": "assets/qq_emoji/382/apng/382.png"
+    },
+    "383": {
+      "name": "/企鹅爱心",
+      "path": "assets/qq_emoji/383/apng/383.png"
+    },
+    "384": {
+      "name": "/晚安",
+      "path": "assets/qq_emoji/384/apng/384.png"
+    },
+    "385": {
+      "name": "/太气了",
+      "path": "assets/qq_emoji/385/apng/385.png"
+    },
+    "386": {
+      "name": "/呜呜呜",
+      "path": "assets/qq_emoji/386/apng/386.png"
+    },
+    "387": {
+      "name": "/太好笑",
+      "path": "assets/qq_emoji/387/apng/387.png"
+    },
+    "388": {
+      "name": "/太头疼",
+      "path": "assets/qq_emoji/388/apng/388.png"
+    },
+    "389": {
+      "name": "/太赞了",
+      "path": "assets/qq_emoji/389/apng/389.png"
+    },
+    "390": {
+      "name": "/太头秃",
+      "path": "assets/qq_emoji/390/apng/390.png"
+    },
+    "391": {
+      "name": "/太沧桑",
+      "path": "assets/qq_emoji/391/apng/391.png"
+    },
+    "392": {
+      "name": "/龙年快乐",
+      "path": "assets/qq_emoji/392/apng/392.png"
+    },
+    "393": {
+      "name": "/新年中龙",
+      "path": "assets/qq_emoji/393/apng/393.png"
+    },
+    "394": {
+      "name": "/新年大龙",
+      "path": "assets/qq_emoji/394/apng/394.png"
+    },
+    "395": {
+      "name": "/略略略",
+      "path": "assets/qq_emoji/395/apng/395.png"
+    },
+    "396": {
+      "name": "/狼狗",
+      "path": "assets/qq_emoji/396/apng/396.png"
+    },
+    "397": {
+      "name": "/抛媚眼",
+      "path": "assets/qq_emoji/397/apng/397.png"
+    },
+    "398": {
+      "name": "/超级ok",
+      "path": "assets/qq_emoji/398/apng/398.png"
+    },
+    "399": {
+      "name": "/tui",
+      "path": "assets/qq_emoji/399/apng/399.png"
+    },
+    "400": {
+      "name": "/快乐",
+      "path": "assets/qq_emoji/400/apng/400.png"
+    },
+    "401": {
+      "name": "/超级转圈",
+      "path": "assets/qq_emoji/401/apng/401.png"
+    },
+    "402": {
+      "name": "/别说话",
+      "path": "assets/qq_emoji/402/apng/402.png"
+    },
+    "403": {
+      "name": "/出去玩",
+      "path": "assets/qq_emoji/403/apng/403.png"
+    },
+    "404": {
+      "name": "/闪亮登场",
+      "path": "assets/qq_emoji/404/apng/404.png"
+    },
+    "405": {
+      "name": "/好运来",
+      "path": "assets/qq_emoji/405/apng/405.png"
+    },
+    "406": {
+      "name": "/姐是女王",
+      "path": "assets/qq_emoji/406/apng/406.png"
+    },
+    "407": {
+      "name": "/我听听",
+      "path": "assets/qq_emoji/407/apng/407.png"
+    },
+    "408": {
+      "name": "/臭美",
+      "path": "assets/qq_emoji/408/apng/408.png"
+    },
+    "409": {
+      "name": "/送你花花",
+      "path": "assets/qq_emoji/409/apng/409.png"
+    },
+    "410": {
+      "name": "/么么哒",
+      "path": "assets/qq_emoji/410/apng/410.png"
+    },
+    "411": {
+      "name": "/一起嗨",
+      "path": "assets/qq_emoji/411/apng/411.png"
+    },
+    "412": {
+      "name": "/开心",
+      "path": "assets/qq_emoji/412/apng/412.png"
+    },
+    "413": {
+      "name": "/摇起来",
+      "path": "assets/qq_emoji/413/apng/413.png"
+    },
+    "415": {
+      "name": "/划龙舟",
+      "path": "assets/qq_emoji/415/apng/415.png"
+    },
+    "416": {
+      "name": "/中龙舟",
+      "path": "assets/qq_emoji/416/apng/416.png"
+    },
+    "417": {
+      "name": "/大龙舟",
+      "path": "assets/qq_emoji/417/apng/417.png"
+    },
+    "418": {
+      "name": "/填罐罐",
+      "path": "assets/qq_emoji/418/apng/418.png"
+    },
+    "419": {
+      "name": "/火车",
+      "path": "assets/qq_emoji/419/apng/419.png"
+    },
+    "420": {
+      "name": "/中火车",
+      "path": "assets/qq_emoji/420/apng/420.png"
+    },
+    "421": {
+      "name": "/大火车",
+      "path": "assets/qq_emoji/421/apng/421.png"
+    },
+    "422": {
+      "name": "/粽于等到你",
+      "path": "assets/qq_emoji/422/apng/422.png"
+    },
+    "423": {
+      "name": "/复兴号",
+      "path": "assets/qq_emoji/423/apng/423.png"
+    },
+    "424": {
+      "name": "/续标识",
+      "path": "assets/qq_emoji/424/apng/424.png"
+    },
+    "425": {
+      "name": "/求放过",
+      "path": "assets/qq_emoji/425/apng/425.png"
+    },
+    "426": {
+      "name": "/玩火",
+      "path": "assets/qq_emoji/426/apng/426.png"
+    },
+    "427": {
+      "name": "/偷感",
+      "path": "assets/qq_emoji/427/apng/427.png"
+    },
+    "428": {
+      "name": "/收到",
+      "path": "assets/qq_emoji/428/apng/428.png"
+    },
+    "429": {
+      "name": "/蛇年快乐",
+      "path": "assets/qq_emoji/429/apng/429.png"
+    },
+    "430": {
+      "name": "/蛇身",
+      "path": "assets/qq_emoji/430/apng/430.png"
+    },
+    "431": {
+      "name": "/蛇尾",
+      "path": "assets/qq_emoji/431/apng/431.png"
+    },
+    "432": {
+      "name": "/灵蛇献瑞",
+      "path": "assets/qq_emoji/432/apng/432.png"
+    },
+    "433": {
+      "name": "/大鸽",
+      "path": "assets/qq_emoji/433/apng/433.png"
+    },
+    "434": {
+      "name": "/鸽来了",
+      "path": "assets/qq_emoji/434/apng/434.png"
+    },
+    "435": {
+      "name": "/关我鸟事",
+      "path": "assets/qq_emoji/435/apng/435.png"
+    },
+    "436": {
+      "name": "/跟鸽走",
+      "path": "assets/qq_emoji/436/apng/436.png"
+    },
+    "437": {
+      "name": "/鸽鸽生气",
+      "path": "assets/qq_emoji/437/apng/437.png"
+    },
+    "438": {
+      "name": "/可靠",
+      "path": "assets/qq_emoji/438/apng/438.png"
+    },
+    "439": {
+      "name": "/鸽瞅瞅",
+      "path": "assets/qq_emoji/439/apng/439.png"
+    },
+    "440": {
+      "name": "/鸽喜欢",
+      "path": "assets/qq_emoji/440/apng/440.png"
+    },
+    "441": {
+      "name": "/相信鸽",
+      "path": "assets/qq_emoji/441/apng/441.png"
+    },
+    "442": {
+      "name": "/鸽王",
+      "path": "assets/qq_emoji/442/apng/442.png"
+    },
+    "443": {
+      "name": "/戳一下",
+      "path": "assets/qq_emoji/443/apng/443.png"
+    },
+    "444": {
+      "name": "/超级6",
+      "path": "assets/qq_emoji/444/apng/444.png"
+    },
+    "445": {
+      "name": "/比个心",
+      "path": "assets/qq_emoji/445/apng/445.png"
+    },
+    "446": {
+      "name": "/超级心碎",
+      "path": "assets/qq_emoji/446/apng/446.png"
+    },
+    "447": {
+      "name": "/太赞了",
+      "path": "assets/qq_emoji/447/apng/447.png"
+    },
+    "448": {
+      "name": "/放大招",
+      "path": "assets/qq_emoji/448/apng/448.png"
+    },
+    "449": {
+      "name": "/+1",
+      "path": "assets/qq_emoji/449/apng/449.png"
+    },
+    "450": {
+      "name": "/撇嘴",
+      "path": "assets/qq_emoji/450/apng/450.png"
+    },
+    "451": {
+      "name": "/色",
+      "path": "assets/qq_emoji/451/apng/451.png"
+    },
+    "452": {
+      "name": "/微笑",
+      "path": "assets/qq_emoji/452/apng/452.png"
+    },
+    "453": {
+      "name": "/发呆",
+      "path": "assets/qq_emoji/453/apng/453.png"
+    },
+    "454": {
+      "name": "/得意",
+      "path": "assets/qq_emoji/454/apng/454.png"
+    },
+    "455": {
+      "name": "/害羞",
+      "path": "assets/qq_emoji/455/apng/455.png"
+    },
+    "456": {
+      "name": "/闭嘴",
+      "path": "assets/qq_emoji/456/apng/456.png"
+    },
+    "457": {
+      "name": "/睡",
+      "path": "assets/qq_emoji/457/apng/457.png"
+    },
+    "458": {
+      "name": "/我吗",
+      "path": "assets/qq_emoji/458/apng/458.png"
+    },
+    "459": {
+      "name": "/优雅",
+      "path": "assets/qq_emoji/459/apng/459.png"
+    },
+    "460": {
+      "name": "/硬撑",
+      "path": "assets/qq_emoji/460/apng/460.png"
+    },
+    "461": {
+      "name": "/宕机",
+      "path": "assets/qq_emoji/461/apng/461.png"
+    },
+    "462": {
+      "name": "/无语",
+      "path": "assets/qq_emoji/462/apng/462.png"
+    },
+    "463": {
+      "name": "/新年快乐",
+      "path": "assets/qq_emoji/463/apng/463.png"
+    },
+    "464": {
+      "name": "/马上到",
+      "path": "assets/qq_emoji/464/apng/464.png"
+    },
+    "465": {
+      "name": "/拆红包",
+      "path": "assets/qq_emoji/465/apng/465.png"
+    },
+    "466": {
+      "name": "/羞羞哒",
+      "path": "assets/qq_emoji/466/apng/466.png"
+    },
+    "467": {
+      "name": "/摇花手",
+      "path": "assets/qq_emoji/467/apng/467.png"
+    },
+    "468": {
+      "name": "/失眠",
+      "path": "assets/qq_emoji/468/apng/468.png"
+    },
+    "469": {
+      "name": "/坚毅",
+      "path": "assets/qq_emoji/469/apng/469.png"
+    },
+    "470": {
+      "name": "/马到成功",
+      "path": "assets/qq_emoji/470/apng/470.png"
+    },
+    "471": {
+      "name": "/深情",
+      "path": "assets/qq_emoji/471/apng/471.png"
+    },
+    "472": {
+      "name": "/心动",
+      "path": "assets/qq_emoji/472/apng/472.png"
+    },
+    "473": {
+      "name": "/爱意",
+      "path": "assets/qq_emoji/473/apng/473.png"
+    },
+    "474": {
+      "name": "/给你一拳",
+      "path": "assets/qq_emoji/474/apng/474.png"
+    },
+    "475": {
+      "name": "/干饭",
+      "path": "assets/qq_emoji/475/apng/475.png"
+    },
+    "476": {
+      "name": "/不是吧",
+      "path": "assets/qq_emoji/476/apng/476.png"
+    },
+    "477": {
+      "name": "/你懂的",
+      "path": "assets/qq_emoji/477/apng/477.png"
+    },
+    "478": {
+      "name": "/对的对的",
+      "path": "assets/qq_emoji/478/apng/478.png"
+    },
+    "479": {
+      "name": "/不对不对",
+      "path": "assets/qq_emoji/479/apng/479.png"
+    },
+    "480": {
+      "name": "/散味儿",
+      "path": "assets/qq_emoji/480/apng/480.png"
+    },
+    "481": {
+      "name": "/学习",
+      "path": "assets/qq_emoji/481/apng/481.png"
+    },
+    "482": {
+      "name": "/热化了",
+      "path": "assets/qq_emoji/482/apng/482.png"
+    },
+    "483": {
+      "name": "/略",
+      "path": "assets/qq_emoji/483/apng/483.png"
+    },
+    "484": {
+      "name": "/比爱心",
+      "path": "assets/qq_emoji/484/apng/484.png"
+    },
+    "485": {
+      "name": "/开学啦",
+      "path": "assets/qq_emoji/485/apng/485.png"
+    },
+    "486": {
+      "name": "/开学啦2",
+      "path": "assets/qq_emoji/486/apng/486.png"
+    },
+    "487": {
+      "name": "/开学啦3",
+      "path": "assets/qq_emoji/487/apng/487.png"
+    },
+    "488": {
+      "name": "/开学大吉",
+      "path": "assets/qq_emoji/488/apng/488.png"
+    },
+    "489": {
+      "name": "/知识增加",
+      "path": "assets/qq_emoji/489/apng/489.png"
+    },
+    "490": {
+      "name": "/能送我吗",
+      "path": "assets/qq_emoji/490/apng/490.png"
+    },
+    "491": {
+      "name": "/自信学霸",
+      "path": "assets/qq_emoji/491/apng/491.png"
+    },
+    "492": {
+      "name": "/让我细品",
+      "path": "assets/qq_emoji/492/apng/492.png"
+    },
+    "493": {
+      "name": "/又是早八",
+      "path": "assets/qq_emoji/493/apng/493.png"
+    },
+    "494": {
+      "name": "/举杯邀月",
+      "path": "assets/qq_emoji/494/apng/494.png"
+    },
+    "495": {
+      "name": "/兔来",
+      "path": "assets/qq_emoji/495/apng/495.png"
+    },
+    "496": {
+      "name": "/阴晴圆缺",
+      "path": "assets/qq_emoji/496/apng/496.png"
+    },
+    "497": {
+      "name": "/休假了",
+      "path": "assets/qq_emoji/497/apng/497.png"
+    },
+    "498": {
+      "name": "/中!",
+      "path": "assets/qq_emoji/498/apng/498.png"
+    },
+    "499": {
+      "name": "/观月C位",
+      "path": "assets/qq_emoji/499/apng/499.png"
+    },
+    "500": {
+      "name": "/秋秋赏月",
+      "path": "assets/qq_emoji/500/apng/500.png"
+    },
+    "501": {
+      "name": "/秋秋之约",
+      "path": "assets/qq_emoji/501/apng/501.png"
+    },
+    "502": {
+      "name": "/秋秋泛舟",
+      "path": "assets/qq_emoji/502/apng/502.png"
+    },
+    "503": {
+      "name": "/秋愿达成",
+      "path": "assets/qq_emoji/503/apng/503.png"
+    },
+    "504": {
+      "name": "/同你玩",
+      "path": "assets/qq_emoji/504/apng/504.png"
+    },
+    "505": {
+      "name": "/送花花",
+      "path": "assets/qq_emoji/505/apng/505.png"
+    },
+    "506": {
+      "name": "/捡到宝了",
+      "path": "assets/qq_emoji/506/apng/506.png"
+    },
+    "507": {
+      "name": "/被发现了",
+      "path": "assets/qq_emoji/507/apng/507.png"
+    },
+    "〽": {
+      "name": "/股票",
+      "path": null
+    },
+    "☀": {
+      "name": "/晴天",
+      "path": "assets/qq_emoji/☀/png/☀.png"
+    },
+    "☁": {
+      "name": "/云朵",
+      "path": null
+    },
+    "☎": {
+      "name": "/电话",
+      "path": null
+    },
+    "☔": {
+      "name": "/雨天",
+      "path": null
+    },
+    "☕": {
+      "name": "/咖啡",
+      "path": "assets/qq_emoji/☕/png/☕.png"
+    },
+    "☝": {
+      "name": "/向上",
+      "path": null
+    },
+    "☺": {
+      "name": "/可爱",
+      "path": "assets/qq_emoji/☺/png/☺.png"
+    },
+    "♣": {
+      "name": "/扑克",
+      "path": null
+    },
+    "♨": {
+      "name": "/热",
+      "path": null
+    },
+    "⚡": {
+      "name": "/闪电",
+      "path": null
+    },
+    "⛄": {
+      "name": "/雪人",
+      "path": null
+    },
+    "⛪": {
+      "name": "/教堂",
+      "path": null
+    },
+    "⛵": {
+      "name": "/船",
+      "path": null
+    },
+    "✈": {
+      "name": "/飞机",
+      "path": null
+    },
+    "✌": {
+      "name": "/胜利",
+      "path": null
+    },
+    "✨": {
+      "name": "/闪光",
+      "path": "assets/qq_emoji/✨/png/✨.png"
+    },
+    "❌": {
+      "name": "/错误",
+      "path": null
+    },
+    "❔": {
+      "name": "/问号",
+      "path": "assets/qq_emoji/❔/png/❔.png"
+    },
+    "❕": {
+      "name": "/叹号",
+      "path": null
+    },
+    "⭐": {
+      "name": "/星星",
+      "path": null
+    },
+    "⭕": {
+      "name": "/正确",
+      "path": null
+    },
+    "🀄": {
+      "name": "/麻将",
+      "path": null
+    },
+    "🌂": {
+      "name": "/雨伞",
+      "path": null
+    },
+    "🌙": {
+      "name": "/月亮",
+      "path": null
+    },
+    "🌴": {
+      "name": "/椰子树",
+      "path": null
+    },
+    "🌹": {
+      "name": "/玫瑰",
+      "path": "assets/qq_emoji/🌹/png/🌹.png"
+    },
+    "🍉": {
+      "name": "/西瓜",
+      "path": "assets/qq_emoji/🍉/png/🍉.png"
+    },
+    "🍊": {
+      "name": "/橙子",
+      "path": null
+    },
+    "🍎": {
+      "name": "/苹果",
+      "path": "assets/qq_emoji/🍎/png/🍎.png"
+    },
+    "🍓": {
+      "name": "/草莓",
+      "path": "assets/qq_emoji/🍓/png/🍓.png"
+    },
+    "🍔": {
+      "name": "/汉堡",
+      "path": null
+    },
+    "🍙": {
+      "name": "/饭团",
+      "path": null
+    },
+    "🍚": {
+      "name": "/米饭",
+      "path": null
+    },
+    "🍜": {
+      "name": "/拉面",
+      "path": "assets/qq_emoji/🍜/png/🍜.png"
+    },
+    "🍝": {
+      "name": "/意面",
+      "path": null
+    },
+    "🍞": {
+      "name": "/面包",
+      "path": "assets/qq_emoji/🍞/png/🍞.png"
+    },
+    "🍟": {
+      "name": "/薯条",
+      "path": null
+    },
+    "🍣": {
+      "name": "/寿司",
+      "path": null
+    },
+    "🍧": {
+      "name": "/刨冰",
+      "path": "assets/qq_emoji/🍧/png/🍧.png"
+    },
+    "🍳": {
+      "name": "/煎蛋",
+      "path": null
+    },
+    "🍸": {
+      "name": "/高脚杯",
+      "path": null
+    },
+    "🍺": {
+      "name": "/啤酒",
+      "path": "assets/qq_emoji/🍺/png/🍺.png"
+    },
+    "🍻": {
+      "name": "/干杯",
+      "path": "assets/qq_emoji/🍻/png/🍻.png"
+    },
+    "🎀": {
+      "name": "/蝴蝶结",
+      "path": null
+    },
+    "🎂": {
+      "name": "/蛋糕",
+      "path": null
+    },
+    "🎄": {
+      "name": "/圣诞树",
+      "path": null
+    },
+    "🎈": {
+      "name": "/气球",
+      "path": null
+    },
+    "🎉": {
+      "name": "/庆祝",
+      "path": "assets/qq_emoji/🎉/png/🎉.png"
+    },
+    "🎤": {
+      "name": "/话筒",
+      "path": null
+    },
+    "🎥": {
+      "name": "/摄影机",
+      "path": null
+    },
+    "🎰": {
+      "name": "/老虎机",
+      "path": null
+    },
+    "🎸": {
+      "name": "/吉他",
+      "path": null
+    },
+    "🏆": {
+      "name": "/奖杯",
+      "path": null
+    },
+    "🏠": {
+      "name": "/家",
+      "path": null
+    },
+    "🏥": {
+      "name": "/医院",
+      "path": null
+    },
+    "🏦": {
+      "name": "/银行",
+      "path": null
+    },
+    "🏧": {
+      "name": "/取款机",
+      "path": null
+    },
+    "🏨": {
+      "name": "/酒店",
+      "path": null
+    },
+    "🏪": {
+      "name": "/便利店",
+      "path": "assets/qq_emoji/🏪/png/🏪.png"
+    },
+    "🐎": {
+      "name": "/骑马",
+      "path": "assets/qq_emoji/🐎/png/🐎.png"
+    },
+    "🐔": {
+      "name": "/公鸡",
+      "path": "assets/qq_emoji/🐔/png/🐔.png"
+    },
+    "🐙": {
+      "name": "/章鱼",
+      "path": null
+    },
+    "🐚": {
+      "name": "/海螺",
+      "path": null
+    },
+    "🐛": {
+      "name": "/虫",
+      "path": "assets/qq_emoji/🐛/png/🐛.png"
+    },
+    "🐠": {
+      "name": "/鱼",
+      "path": null
+    },
+    "🐤": {
+      "name": "/小鸡",
+      "path": null
+    },
+    "🐧": {
+      "name": "/企鹅",
+      "path": null
+    },
+    "🐨": {
+      "name": "/树懒",
+      "path": null
+    },
+    "🐭": {
+      "name": "/老鼠",
+      "path": null
+    },
+    "🐮": {
+      "name": "/牛",
+      "path": "assets/qq_emoji/🐮/png/🐮.png"
+    },
+    "🐯": {
+      "name": "/老虎",
+      "path": null
+    },
+    "🐳": {
+      "name": "/鲸鱼",
+      "path": "assets/qq_emoji/🐳/png/🐳.png"
+    },
+    "🐵": {
+      "name": "/猴",
+      "path": "assets/qq_emoji/🐵/png/🐵.png"
+    },
+    "🐶": {
+      "name": "/狗",
+      "path": "assets/qq_emoji/🐶/png/🐶.png"
+    },
+    "🐷": {
+      "name": "/猪",
+      "path": "assets/qq_emoji/🐷/png/🐷.png"
+    },
+    "🐸": {
+      "name": "/青蛙",
+      "path": "assets/qq_emoji/🐸/png/🐸.png"
+    },
+    "👀": {
+      "name": "/眼睛",
+      "path": "assets/qq_emoji/👀/png/👀.png"
+    },
+    "👂": {
+      "name": "/耳朵",
+      "path": null
+    },
+    "👃": {
+      "name": "/鼻子",
+      "path": null
+    },
+    "👄": {
+      "name": "/嘴唇",
+      "path": null
+    },
+    "👆": {
+      "name": "/向上",
+      "path": "assets/qq_emoji/👆/png/👆.png"
+    },
+    "👇": {
+      "name": "/向下",
+      "path": null
+    },
+    "👈": {
+      "name": "/向左",
+      "path": null
+    },
+    "👉": {
+      "name": "/向右",
+      "path": null
+    },
+    "👊": {
+      "name": "/拳头",
+      "path": "assets/qq_emoji/👊/png/👊.png"
+    },
+    "👌": {
+      "name": "/好的",
+      "path": "assets/qq_emoji/👌/png/👌.png"
+    },
+    "👍": {
+      "name": "/厉害",
+      "path": "assets/qq_emoji/👍/png/👍.png"
+    },
+    "👎": {
+      "name": "/鄙视",
+      "path": "assets/qq_emoji/👎/png/👎.png"
+    },
+    "👏": {
+      "name": "/鼓掌",
+      "path": "assets/qq_emoji/👏/png/👏.png"
+    },
+    "👑": {
+      "name": "/皇冠",
+      "path": null
+    },
+    "👒": {
+      "name": "/帽子",
+      "path": null
+    },
+    "👕": {
+      "name": "/衣服",
+      "path": null
+    },
+    "👗": {
+      "name": "/连衣裙",
+      "path": null
+    },
+    "👙": {
+      "name": "/内衣",
+      "path": null
+    },
+    "👜": {
+      "name": "/包",
+      "path": null
+    },
+    "👟": {
+      "name": "/鞋子",
+      "path": null
+    },
+    "👠": {
+      "name": "/高跟鞋",
+      "path": null
+    },
+    "👢": {
+      "name": "/靴子",
+      "path": "assets/qq_emoji/👢/png/👢.png"
+    },
+    "👣": {
+      "name": "/脚印",
+      "path": null
+    },
+    "👦": {
+      "name": "/男孩",
+      "path": "assets/qq_emoji/👦/png/👦.png"
+    },
+    "👧": {
+      "name": "/女孩",
+      "path": "assets/qq_emoji/👧/png/👧.png"
+    },
+    "👨": {
+      "name": "/爸爸",
+      "path": null
+    },
+    "👩": {
+      "name": "/妈妈",
+      "path": null
+    },
+    "👻": {
+      "name": "/幽灵",
+      "path": "assets/qq_emoji/👻/png/👻.png"
+    },
+    "👼": {
+      "name": "/天使",
+      "path": null
+    },
+    "💀": {
+      "name": "/骷髅",
+      "path": null
+    },
+    "💄": {
+      "name": "/口红",
+      "path": null
+    },
+    "💈": {
+      "name": "/理发厅",
+      "path": null
+    },
+    "💉": {
+      "name": "/打针",
+      "path": "assets/qq_emoji/💉/png/💉.png"
+    },
+    "💊": {
+      "name": "/药丸",
+      "path": null
+    },
+    "💍": {
+      "name": "/戒指",
+      "path": null
+    },
+    "💓": {
+      "name": "/爱心",
+      "path": "assets/qq_emoji/💓/png/💓.png"
+    },
+    "💝": {
+      "name": "/礼物",
+      "path": "assets/qq_emoji/💝/png/💝.png"
+    },
+    "💣": {
+      "name": "/炸弹",
+      "path": "assets/qq_emoji/💣/png/💣.png"
+    },
+    "💤": {
+      "name": "/睡觉",
+      "path": "assets/qq_emoji/💤/png/💤.png"
+    },
+    "💦": {
+      "name": "/水",
+      "path": "assets/qq_emoji/💦/png/💦.png"
+    },
+    "💨": {
+      "name": "/吹气",
+      "path": "assets/qq_emoji/💨/png/💨.png"
+    },
+    "💩": {
+      "name": "/便便",
+      "path": "assets/qq_emoji/💩/png/💩.png"
+    },
+    "💪": {
+      "name": "/肌肉",
+      "path": "assets/qq_emoji/💪/png/💪.png"
+    },
+    "💰": {
+      "name": "/钱",
+      "path": null
+    },
+    "💻": {
+      "name": "/电脑",
+      "path": null
+    },
+    "💿": {
+      "name": "/光碟",
+      "path": null
+    },
+    "📠": {
+      "name": "/传真",
+      "path": null
+    },
+    "📫": {
+      "name": "/邮箱",
+      "path": "assets/qq_emoji/📫/png/📫.png"
+    },
+    "📱": {
+      "name": "/手机",
+      "path": null
+    },
+    "📷": {
+      "name": "/相机",
+      "path": null
+    },
+    "🔑": {
+      "name": "/钥匙",
+      "path": null
+    },
+    "🔒": {
+      "name": "/锁",
+      "path": null
+    },
+    "🔔": {
+      "name": "/铃铛",
+      "path": null
+    },
+    "🔥": {
+      "name": "/火",
+      "path": "assets/qq_emoji/🔥/png/🔥.png"
+    },
+    "🔫": {
+      "name": "/手枪",
+      "path": "assets/qq_emoji/🔫/png/🔫.png"
+    },
+    "😁": {
+      "name": "/呲牙",
+      "path": "assets/qq_emoji/😁/png/😁.png"
+    },
+    "😂": {
+      "name": "/激动",
+      "path": "assets/qq_emoji/😂/png/😂.png"
+    },
+    "😄": {
+      "name": "/高兴",
+      "path": "assets/qq_emoji/😄/png/😄.png"
+    },
+    "😉": {
+      "name": "/媚眼",
+      "path": null
+    },
+    "😊": {
+      "name": "/嘿嘿",
+      "path": "assets/qq_emoji/😊/png/😊.png"
+    },
+    "😌": {
+      "name": "/羞涩",
+      "path": "assets/qq_emoji/😌/png/😌.png"
+    },
+    "😍": {
+      "name": "/花痴",
+      "path": "assets/qq_emoji/😍/png/😍.png"
+    },
+    "😏": {
+      "name": "/哼哼",
+      "path": "assets/qq_emoji/😏/png/😏.png"
+    },
+    "😒": {
+      "name": "/不屑",
+      "path": "assets/qq_emoji/😒/png/😒.png"
+    },
+    "😓": {
+      "name": "/汗",
+      "path": "assets/qq_emoji/😓/png/😓.png"
+    },
+    "😔": {
+      "name": "/失落",
+      "path": "assets/qq_emoji/😔/png/😔.png"
+    },
+    "😘": {
+      "name": "/飞吻",
+      "path": "assets/qq_emoji/😘/png/😘.png"
+    },
+    "😚": {
+      "name": "/亲亲",
+      "path": "assets/qq_emoji/😚/png/😚.png"
+    },
+    "😜": {
+      "name": "/淘气",
+      "path": "assets/qq_emoji/😜/png/😜.png"
+    },
+    "😝": {
+      "name": "/吐舌",
+      "path": "assets/qq_emoji/😝/png/😝.png"
+    },
+    "😭": {
+      "name": "/大哭",
+      "path": "assets/qq_emoji/😭/png/😭.png"
+    },
+    "😰": {
+      "name": "/紧张",
+      "path": "assets/qq_emoji/😰/png/😰.png"
+    },
+    "😱": {
+      "name": "/害怕",
+      "path": "assets/qq_emoji/😱/png/😱.png"
+    },
+    "😳": {
+      "name": "/瞪眼",
+      "path": "assets/qq_emoji/😳/png/😳.png"
+    },
+    "🙏": {
+      "name": "/合十",
+      "path": "assets/qq_emoji/🙏/png/🙏.png"
+    },
+    "🚀": {
+      "name": "/火箭",
+      "path": null
+    },
+    "🚄": {
+      "name": "/列车",
+      "path": null
+    },
+    "🚌": {
+      "name": "/公交",
+      "path": null
+    },
+    "🚗": {
+      "name": "/汽车",
+      "path": null
+    },
+    "🚤": {
+      "name": "/快艇",
+      "path": null
+    },
+    "🚥": {
+      "name": "/信号灯",
+      "path": null
+    },
+    "🚧": {
+      "name": "/路障",
+      "path": null
+    },
+    "🚬": {
+      "name": "/吸烟",
+      "path": "assets/qq_emoji/🚬/png/🚬.png"
+    },
+    "🚲": {
+      "name": "/自行车",
+      "path": null
+    },
+    "🚹": {
+      "name": "/男性",
+      "path": null
+    },
+    "🚺": {
+      "name": "/女性",
+      "path": null
+    },
+    "🚽": {
+      "name": "/马桶",
+      "path": null
+    },
+    "🛀": {
+      "name": "/浴缸",
+      "path": null
+    }
+  }
+}
